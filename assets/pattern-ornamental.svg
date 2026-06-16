@@ -1,0 +1,58 @@
+<svg
+  width="420"
+  height="220"
+  viewBox="0 0 420 220"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+>
+  <g
+    stroke="currentColor"
+    stroke-width="1.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity="0.18"
+  >
+    <!-- Arco superior -->
+    <path d="M92 88C132 28 288 28 328 88" />
+    <path d="M108 88C145 44 275 44 312 88" />
+
+    <!-- Líneas laterales -->
+    <path d="M36 110H132" />
+    <path d="M288 110H384" />
+
+    <!-- Curvas ornamentales izquierda -->
+    <path d="M132 110C104 108 88 94 86 76" />
+    <path d="M86 76C84 58 104 50 112 66" />
+    <path d="M112 66C118 78 104 84 96 76" />
+    <path d="M132 110C104 114 88 128 86 146" />
+    <path d="M86 146C84 164 104 172 112 156" />
+    <path d="M112 156C118 144 104 138 96 146" />
+
+    <!-- Curvas ornamentales derecha -->
+    <path d="M288 110C316 108 332 94 334 76" />
+    <path d="M334 76C336 58 316 50 308 66" />
+    <path d="M308 66C302 78 316 84 324 76" />
+    <path d="M288 110C316 114 332 128 334 146" />
+    <path d="M334 146C336 164 316 172 308 156" />
+    <path d="M308 156C302 144 316 138 324 146" />
+
+    <!-- Hoja central minimalista -->
+    <path d="M210 82C210 82 196 98 210 118C224 98 210 82 210 82Z" />
+    <path d="M210 118V146" />
+    <path d="M210 104C198 100 190 92 186 80" />
+    <path d="M210 104C222 100 230 92 234 80" />
+    <path d="M210 126C198 126 188 132 182 142" />
+    <path d="M210 126C222 126 232 132 238 142" />
+
+    <!-- Detalles pequeños -->
+    <path d="M204 154C204 154 210 164 216 154" />
+    <path d="M194 154H178" />
+    <path d="M226 154H242" />
+
+    <!-- Puntos decorativos -->
+    <circle cx="154" cy="110" r="1.8" fill="currentColor" stroke="none" />
+    <circle cx="266" cy="110" r="1.8" fill="currentColor" stroke="none" />
+    <circle cx="210" cy="164" r="1.8" fill="currentColor" stroke="none" />
+  </g>
+</svg>

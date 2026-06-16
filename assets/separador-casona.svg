@@ -1,0 +1,39 @@
+<svg
+  width="520"
+  height="56"
+  viewBox="0 0 520 56"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+>
+  <g
+    stroke="currentColor"
+    stroke-width="1.25"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <!-- Líneas -->
+    <path d="M28 28H202" opacity="0.55" />
+    <path d="M318 28H492" opacity="0.55" />
+
+    <!-- Puntos -->
+    <circle cx="218" cy="28" r="2" fill="currentColor" stroke="none" opacity="0.7" />
+    <circle cx="302" cy="28" r="2" fill="currentColor" stroke="none" opacity="0.7" />
+
+    <!-- Hoja central -->
+    <path d="M260 10C260 10 244 24 260 42C276 24 260 10 260 10Z" opacity="0.85" />
+    <path d="M260 42V49" opacity="0.6" />
+
+    <!-- Curvas laterales -->
+    <path d="M238 28C246 28 252 23 254 16" opacity="0.75" />
+    <path d="M282 28C274 28 268 23 266 16" opacity="0.75" />
+    <path d="M238 28C246 28 252 33 254 40" opacity="0.75" />
+    <path d="M282 28C274 28 268 33 266 40" opacity="0.75" />
+
+    <!-- Mini hojas -->
+    <path d="M246 18C240 17 236 13 234 8" opacity="0.5" />
+    <path d="M274 18C280 17 284 13 286 8" opacity="0.5" />
+    <path d="M246 38C240 39 236 43 234 48" opacity="0.5" />
+    <path d="M274 38C280 39 284 43 286 48" opacity="0.5" />
+  </g>
+</svg>
